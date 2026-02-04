@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fb54623e67af2b64fa15bdc1fd0eb5eb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+</head>
+<body>
+    
+    <h3 align="center" style="font-size:16px; color:white; background-color:rgba(0,0,0,0.5); 
+                 padding:10px; border-radius:10px;"><b>Peta Interaktif Sebaran Banjir Pluvial</b></h3>
+    
+            <div class="folium-map" id="map_fb54623e67af2b64fa15bdc1fd0eb5eb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fb54623e67af2b64fa15bdc1fd0eb5eb = L.map(
+                "map_fb54623e67af2b64fa15bdc1fd0eb5eb",
+                {
+                    center: [7.375222222222216, 3.8895555555555497],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+
+            
+
+        
+    
+            var tile_layer_907c2c2bf56d650972fd551ccdbeda5a = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_907c2c2bf56d650972fd551ccdbeda5a.addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+        
+    
+            L.control.fullscreen(
+                {
+  "position": "topright",
+  "title": "Expand",
+  "titleCancel": "Exit",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+        
+    
+            var circle_marker_7bb75252d014487d6860c3ae508496d1 = L.circleMarker(
+                [7.32666666666666, 3.89416666666666],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#008080", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15, "stroke": true, "weight": 3}
+            ).addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+        
+    
+        var popup_954262e20710d51ddfe7c26c126cc60d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2dcb7ef36d1af991b40c51c216ded4ca = $(`<div id="html_2dcb7ef36d1af991b40c51c216ded4ca" style="width: 100.0%; height: 100.0%;">     <div style="background-color: #f0f0f0; padding: 10px; border-radius: 5px; border-left: 5px solid #008080;">         <b style="color: #008080;">Susc: Low</b><br>         📐 Slope: 63.6°<br>         🌧️ Rain: 69.5mm     </div>     </div>`)[0];
+                popup_954262e20710d51ddfe7c26c126cc60d.setContent(html_2dcb7ef36d1af991b40c51c216ded4ca);
+            
+        
+
+        circle_marker_7bb75252d014487d6860c3ae508496d1.bindPopup(popup_954262e20710d51ddfe7c26c126cc60d)
+        ;
+
+        
+    
+    
+            circle_marker_7bb75252d014487d6860c3ae508496d1.bindTooltip(
+                `<div>
+                     Klik untuk detail metadata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_33fe7fd8ba70aa823491948ead03c97a = L.circleMarker(
+                [7.4186111111111, 3.895],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#008080", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15, "stroke": true, "weight": 3}
+            ).addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+        
+    
+        var popup_62785889d912277d4be63d3058426059 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_37f6d8718adb5e633f0583a40a436552 = $(`<div id="html_37f6d8718adb5e633f0583a40a436552" style="width: 100.0%; height: 100.0%;">     <div style="background-color: #f0f0f0; padding: 10px; border-radius: 5px; border-left: 5px solid #008080;">         <b style="color: #008080;">Susc: No_Flood</b><br>         📐 Slope: 42.0°<br>         🌧️ Rain: 83.4mm     </div>     </div>`)[0];
+                popup_62785889d912277d4be63d3058426059.setContent(html_37f6d8718adb5e633f0583a40a436552);
+            
+        
+
+        circle_marker_33fe7fd8ba70aa823491948ead03c97a.bindPopup(popup_62785889d912277d4be63d3058426059)
+        ;
+
+        
+    
+    
+            circle_marker_33fe7fd8ba70aa823491948ead03c97a.bindTooltip(
+                `<div>
+                     Klik untuk detail metadata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6b2e2c051f94fc8476ac2574bfe37781 = L.circleMarker(
+                [7.425, 3.89777777777777],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#008080", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15, "stroke": true, "weight": 3}
+            ).addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+        
+    
+        var popup_ab0de371ac642d601773c13f8ce1f7f0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c5820eacc4e16fba10647ef9f5bcc87f = $(`<div id="html_c5820eacc4e16fba10647ef9f5bcc87f" style="width: 100.0%; height: 100.0%;">     <div style="background-color: #f0f0f0; padding: 10px; border-radius: 5px; border-left: 5px solid #008080;">         <b style="color: #008080;">Susc: Moderate</b><br>         📐 Slope: 62.9°<br>         🌧️ Rain: 66.7mm     </div>     </div>`)[0];
+                popup_ab0de371ac642d601773c13f8ce1f7f0.setContent(html_c5820eacc4e16fba10647ef9f5bcc87f);
+            
+        
+
+        circle_marker_6b2e2c051f94fc8476ac2574bfe37781.bindPopup(popup_ab0de371ac642d601773c13f8ce1f7f0)
+        ;
+
+        
+    
+    
+            circle_marker_6b2e2c051f94fc8476ac2574bfe37781.bindTooltip(
+                `<div>
+                     Klik untuk detail metadata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b85325aee66fa8aba6a563023497ec4b = L.circleMarker(
+                [7.38027777777777, 3.85277777777777],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#008080", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15, "stroke": true, "weight": 3}
+            ).addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+        
+    
+        var popup_bc8b819feae758bcb62a388e07f0a6d3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f3094e5f9af4be4f03aeb1f0d07981fe = $(`<div id="html_f3094e5f9af4be4f03aeb1f0d07981fe" style="width: 100.0%; height: 100.0%;">     <div style="background-color: #f0f0f0; padding: 10px; border-radius: 5px; border-left: 5px solid #008080;">         <b style="color: #008080;">Susc: Moderate</b><br>         📐 Slope: 56.5°<br>         🌧️ Rain: 64.7mm     </div>     </div>`)[0];
+                popup_bc8b819feae758bcb62a388e07f0a6d3.setContent(html_f3094e5f9af4be4f03aeb1f0d07981fe);
+            
+        
+
+        circle_marker_b85325aee66fa8aba6a563023497ec4b.bindPopup(popup_bc8b819feae758bcb62a388e07f0a6d3)
+        ;
+
+        
+    
+    
+            circle_marker_b85325aee66fa8aba6a563023497ec4b.bindTooltip(
+                `<div>
+                     Klik untuk detail metadata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_abb47a8b6950cb8b0aded713863c71c5 = L.circleMarker(
+                [7.32555555555555, 3.90805555555555],
+                {"bubblingMouseEvents": true, "color": "#00d4ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#008080", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15, "stroke": true, "weight": 3}
+            ).addTo(map_fb54623e67af2b64fa15bdc1fd0eb5eb);
+        
+    
+        var popup_bf50a6c76d0e314b7ee1a768d7df7af8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_50179cf896b61ad63d3a156c17ccf234 = $(`<div id="html_50179cf896b61ad63d3a156c17ccf234" style="width: 100.0%; height: 100.0%;">     <div style="background-color: #f0f0f0; padding: 10px; border-radius: 5px; border-left: 5px solid #008080;">         <b style="color: #008080;">Susc: Low</b><br>         📐 Slope: 65.7°<br>         🌧️ Rain: 69.5mm     </div>     </div>`)[0];
+                popup_bf50a6c76d0e314b7ee1a768d7df7af8.setContent(html_50179cf896b61ad63d3a156c17ccf234);
+            
+        
+
+        circle_marker_abb47a8b6950cb8b0aded713863c71c5.bindPopup(popup_bf50a6c76d0e314b7ee1a768d7df7af8)
+        ;
+
+        
+    
+    
+            circle_marker_abb47a8b6950cb8b0aded713863c71c5.bindTooltip(
+                `<div>
+                     Klik untuk detail metadata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
